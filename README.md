@@ -4,6 +4,7 @@ Official implementation of **"Doubly-Regressing Approach for Subgroup Fairness"*
 
 [[Paper]](https://openreview.net/forum?id=17UDRTRLmp) [[arXiv]](https://arxiv.org/abs/2510.21091)
 
+
 ## Installation
 
 ```bash
@@ -26,6 +27,7 @@ pip install -r requirements.txt
 python run.py --dataset adult --sens_keys sex,race,age,marital-status --data_dir data/raw/ --method dr --lambda_fair 1.00 --union_mode apriori_forward --n_low_frac 0.2
 ```
 
+
 ### Arguments
 
 | Flag | Type | Default | Description |
@@ -45,6 +47,7 @@ python run.py --dataset adult --sens_keys sex,race,age,marital-status --data_dir
 | `--x_sensitive` | str | `concat` | Sensitive feature handling (`concat` or `drop`) |
 | `--save_dir` | str | `results` | Output directory |
 
+
 ### Datasets
 
 ```
@@ -52,6 +55,7 @@ data/
 └── raw/
     └── adult.csv
 ```
+
 
 ## Citation
 
