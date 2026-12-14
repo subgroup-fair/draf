@@ -9,7 +9,7 @@ Official implementation of **"Doubly-Regressing Approach for Subgroup Fairness"*
 
 ```bash
 git clone https://github.com/subgroup-fair/draf.git
-cd main
+cd draf
 pip install -r requirements.txt
 ```
 
